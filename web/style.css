@@ -16,3 +16,21 @@ body {
     align-items: center;
     gap: 20px;
 }
+
+button {
+    background-color: #00ffd0;
+    border: none;
+    border-radius: 20.5px;
+    width: 200px;
+    height: 70px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+button:hover {
+    width: 210px;
+    height: 80px;
+    transition: 0.3s ease-in-out;
+}
