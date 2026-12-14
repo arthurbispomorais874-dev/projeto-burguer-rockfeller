@@ -4,3 +4,7 @@
     box-sizing: border-box;
     font-family: 'Montserrat', sans-serif;
 }
+
+body {
+    background: radial-gradient(circle at 50% 0%, #0f294a 0%, #050b14 55%, #000000 100%);
+}
