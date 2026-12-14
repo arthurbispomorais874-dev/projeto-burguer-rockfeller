@@ -8,3 +8,11 @@
 body {
     background: radial-gradient(circle at 50% 0%, #0f294a 0%, #050b14 55%, #000000 100%);
 }
+
+.container-button {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
