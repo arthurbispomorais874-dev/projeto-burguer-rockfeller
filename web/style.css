@@ -39,10 +39,17 @@ ul {
     list-style: none;
     display: grid;
     grid-template-columns: 200px 200px 200px;
+    gap: 20px;
+}
+
+li {
+    border: solid 2px #8133ff;
+    border-radius: 5px;
 }
 
 img {
-    width: 200px;
+    width: 100%;
+    border-radius: 10px;
 }
 
 p {
