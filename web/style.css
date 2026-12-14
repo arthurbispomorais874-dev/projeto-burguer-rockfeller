@@ -34,3 +34,17 @@ button:hover {
     height: 80px;
     transition: 0.3s ease-in-out;
 }
+
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+}
+
+img {
+    width: 200px;
+}
+
+p {
+    color: aliceblue;
+}
