@@ -55,3 +55,8 @@ img {
 p {
     color: aliceblue;
 }
+
+.item-price {
+    font-weight: bold;
+    color: #00ffd0;
+}
