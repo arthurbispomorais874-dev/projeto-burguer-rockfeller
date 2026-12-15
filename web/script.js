@@ -1,14 +1,20 @@
 const list = document.querySelector('ul');
-let myLi = ''
+const buttonShowAll = document.querySelector('.show-all');
+let myLi = '';
 
-menuOptions.forEach(product => {
-    myLi = myLi + `
+
+function showAll() {
+    menuOptions.forEach(product => {
+        myLi = myLi + `
            <li>
                 <img src=${product.src}>
                 <p>${product.name}</p>
                 <p class="item-price">R$ ${product.price},00</p>
            </li>
     `
-})
+    })
 
-list.innerHTML = myLi
+    list.innerHTML = myLi;
+};
+
+buttonShowAll.addEventListener('click', showAll);
