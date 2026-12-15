@@ -6,4 +6,4 @@ const menuOptions = [
     { name: 'Big Vegano', price: 55, vegan: true, src: './assets/xvegan.png' },
     { name: 'X-Vegan', price: 45, vegan: true, src: './assets/monstruoso-vegan.png' },
 
-]
+];
