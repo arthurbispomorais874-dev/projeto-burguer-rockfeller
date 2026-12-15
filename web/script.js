@@ -1,15 +1,26 @@
 const list = document.querySelector('ul');
 const buttonShowAll = document.querySelector('.show-all');
-let myLi = '';
+const buttonMapAll = document.querySelector('.map-all');
 
 
-function showAll() {
-    menuOptions.forEach(product => {
+const formatarMoeda = new Intl.NumberFormat('pt-BR', {
+        style: 'currency',
+        currency: 'BRL'
+    });
+
+
+function showAll(productsArray) {
+    let myLi = '';
+
+
+    productsArray.forEach(product => {
         myLi = myLi + `
+
+
            <li>
                 <img src=${product.src}>
                 <p>${product.name}</p>
-                <p class="item-price">R$ ${product.price},00</p>
+                <p class="item-price">${formatarMoeda.format(product.price)}</p>
            </li>
     `
     })
@@ -17,4 +28,15 @@ function showAll() {
     list.innerHTML = myLi;
 };
 
-buttonShowAll.addEventListener('click', showAll);
+function mapAllItems(){
+    const newPrices = menuOptions.map( (product) => ({
+        ...product,
+        price: product.price * 0.9,
+    }))
+
+    showAll(newPrices);
+    
+};
+
+buttonShowAll.addEventListener('click', () => showAll(menuOptions));
+buttonMapAll.addEventListener('click', mapAllItems)
