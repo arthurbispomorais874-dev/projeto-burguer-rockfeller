@@ -1,12 +1,13 @@
 const list = document.querySelector('ul');
 const buttonShowAll = document.querySelector('.show-all');
 const buttonMapAll = document.querySelector('.map-all');
+const buttonSumAll = document.querySelector('.sum-all')
 
 
 const formatarMoeda = new Intl.NumberFormat('pt-BR', {
-        style: 'currency',
-        currency: 'BRL'
-    });
+    style: 'currency',
+    currency: 'BRL'
+});
 
 
 function showAll(productsArray) {
@@ -28,15 +29,31 @@ function showAll(productsArray) {
     list.innerHTML = myLi;
 };
 
-function mapAllItems(){
-    const newPrices = menuOptions.map( (product) => ({
+function mapAllItems() {
+    const newPrices = menuOptions.map((product) => ({
         ...product,
         price: product.price * 0.9,
     }))
 
     showAll(newPrices);
-    
+
 };
 
+
+function sumAllItems() {
+    const totalValue = menuOptions.reduce((acc, product) => {
+        return acc + product.price
+    }, 0)
+
+        list.innerHTML = `
+           <li>
+                <p>O valor total dos produtos é: ${formatarMoeda.format(totalValue)}</p>
+           </li>
+    
+    `
+
+}
+
 buttonShowAll.addEventListener('click', () => showAll(menuOptions));
-buttonMapAll.addEventListener('click', mapAllItems)
+buttonMapAll.addEventListener('click', mapAllItems);
+buttonSumAll.addEventListener('click', sumAllItems)
