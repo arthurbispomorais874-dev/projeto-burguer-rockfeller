@@ -1,7 +1,8 @@
 const list = document.querySelector('ul');
 const buttonShowAll = document.querySelector('.show-all');
 const buttonMapAll = document.querySelector('.map-all');
-const buttonSumAll = document.querySelector('.sum-all')
+const buttonSumAll = document.querySelector('.sum-all');
+const buttonFilterAll = document.querySelector('.filter-all');
 
 
 const formatarMoeda = new Intl.NumberFormat('pt-BR', {
@@ -54,6 +55,24 @@ function sumAllItems() {
 
 }
 
+
+function filterAllItems(){
+    const filterProducts = menuOptions.filter( product => {
+        if(product.vegan === true){
+            return true
+        } else {
+            return false
+        }
+    })
+
+    showAll(filterProducts);
+};
+
+
+
+
+
 buttonShowAll.addEventListener('click', () => showAll(menuOptions));
 buttonMapAll.addEventListener('click', mapAllItems);
-buttonSumAll.addEventListener('click', sumAllItems)
+buttonSumAll.addEventListener('click', sumAllItems);
+buttonFilterAll.addEventListener('click', filterAllItems);
