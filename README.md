@@ -4,7 +4,7 @@ Aplicação web de vitrine para um cardápio de hambúrgueres. O projeto apresen
 
 ## Veja o Projeto Online
 
-![Link-do-Projeto](https://projeto-burguer-rockfeller-pyhp.vercel.app/)
+![Link-do-Projeto](https://projeto-burguer-rockfeller-pyhp.vercel.app)
 
 ## Visão geral
 
