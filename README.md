@@ -2,6 +2,10 @@
 
 Aplicação web de vitrine para um cardápio de hambúrgueres. O projeto apresenta os produtos e permite explorar o menu usando operações comuns de JavaScript: `forEach`, `map`, `reduce` e `filter`.
 
+## Veja o Projeto Online
+
+![Link-do-Projeto](https://projeto-burguer-rockfeller-pyhp.vercel.app/)
+
 ## Visão geral
 
 A página exibe seis opções de hambúrguer com imagem, nome e preço em reais. Os controles permitem:
